@@ -1,0 +1,6 @@
+Welcome to the reciprocal-theorem wiki!
+
+***
+electroosmosis
+osmosis or diffusiosmosis
+thermoosmosis: osmosis due to tangential temperature gradient at the interfacial structure on the surface of object. Based on computing the flux of energy enthalpy carried by forced convection of fluid across a porous barrier and applying Onsager's reciprocal theorem to obtain the momentum flux that would result from an applied temperature gradient.
